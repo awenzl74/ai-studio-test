@@ -1,0 +1,5 @@
+{
+  "name": "Gemini RPG Explorer",
+  "description": "A multi-tab pixel-art adventure where users explore a shared world, chat with speech bubbles, and collect/trade items. Uses BroadcastChannel for local multiplayer simulation.",
+  "requestFramePermissions": []
+}
